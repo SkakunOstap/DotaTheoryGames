@@ -1,0 +1,1229 @@
+{
+    "items": [
+        {
+            "name": "Aghanim's Shard",
+            "cost": 1400,
+            "category": "Consumables",
+            "imgUrl": "img/items/aghanims_shard.jpg",
+            "descriptionPageUrl": "/dota2/Aghanim%27s_Shard"
+        },
+        {
+            "name": "Blood Grenade",
+            "cost": 50,
+            "category": "Consumables",
+            "imgUrl": "img/items/blood_grenade.jpg",
+            "descriptionPageUrl": "/dota2/Blood_Grenade"
+        },
+        {
+            "name": "Bottle",
+            "cost": 675,
+            "category": "Consumables",
+            "imgUrl": "img/items/bottle.jpg",
+            "descriptionPageUrl": "/dota2/Bottle"
+        },
+        {
+            "name": "Clarity",
+            "cost": 60,
+            "category": "Consumables",
+            "imgUrl": "img/items/clarity.jpg",
+            "descriptionPageUrl": "/dota2/Clarity"
+        },
+        {
+            "name": "Dust of Appearance",
+            "cost": 80,
+            "category": "Consumables",
+            "imgUrl": "img/items/dust_of_appearance.jpg",
+            "descriptionPageUrl": "/dota2/Dust_of_Appearance"
+        },
+        {
+            "name": "Enchanted Mango",
+            "cost": 65,
+            "category": "Consumables",
+            "imgUrl": "img/items/enchanted_mango.jpg",
+            "descriptionPageUrl": "/dota2/Enchanted_Mango"
+        },
+        {
+            "name": "Faerie Fire",
+            "cost": 65,
+            "category": "Consumables",
+            "imgUrl": "img/items/faerie_fire.jpg",
+            "descriptionPageUrl": "/dota2/Faerie_Fire"
+        },
+        {
+            "name": "Healing Salve",
+            "cost": 100,
+            "category": "Consumables",
+            "imgUrl": "img/items/healing_salve.jpg",
+            "descriptionPageUrl": "/dota2/Healing_Salve"
+        },
+        {
+            "name": "Observer Ward",
+            "cost": 0,
+            "category": "Consumables",
+            "imgUrl": "img/items/observer_ward.jpg",
+            "descriptionPageUrl": "/dota2/Observer_Ward"
+        },
+        {
+            "name": "Sentry Ward",
+            "cost": 50,
+            "category": "Consumables",
+            "imgUrl": "img/items/sentry_ward.jpg",
+            "descriptionPageUrl": "/dota2/Sentry_Ward"
+        },
+        {
+            "name": "Smoke of Deceit",
+            "cost": 50,
+            "category": "Consumables",
+            "imgUrl": "img/items/smoke_of_deceit.jpg",
+            "descriptionPageUrl": "/dota2/Smoke_of_Deceit"
+        },
+        {
+            "name": "Tango",
+            "cost": 90,
+            "category": "Consumables",
+            "imgUrl": "img/items/tango.jpg",
+            "descriptionPageUrl": "/dota2/Tango"
+        },
+        {
+            "name": "Town Portal Scroll",
+            "cost": 100,
+            "category": "Consumables",
+            "imgUrl": "img/items/town_portal_scroll.jpg",
+            "descriptionPageUrl": "/dota2/Town_Portal_Scroll"
+        },
+        {
+            "name": "Band of Elvenskin",
+            "cost": 450,
+            "category": "Attributes",
+            "imgUrl": "img/items/band_of_elvenskin.jpg",
+            "descriptionPageUrl": "/dota2/Band_of_Elvenskin"
+        },
+        {
+            "name": "Belt of Strength",
+            "cost": 450,
+            "category": "Attributes",
+            "imgUrl": "img/items/belt_of_strength.jpg",
+            "descriptionPageUrl": "/dota2/Belt_of_Strength"
+        },
+        {
+            "name": "Blade of Alacrity",
+            "cost": 1000,
+            "category": "Attributes",
+            "imgUrl": "img/items/blade_of_alacrity.jpg",
+            "descriptionPageUrl": "/dota2/Blade_of_Alacrity"
+        },
+        {
+            "name": "Circlet",
+            "cost": 155,
+            "category": "Attributes",
+            "imgUrl": "img/items/circlet.jpg",
+            "descriptionPageUrl": "/dota2/Circlet"
+        },
+        {
+            "name": "Crown",
+            "cost": 450,
+            "category": "Attributes",
+            "imgUrl": "img/items/crown.jpg",
+            "descriptionPageUrl": "/dota2/Crown"
+        },
+        {
+            "name": "Diadem",
+            "cost": 1000,
+            "category": "Attributes",
+            "imgUrl": "img/items/diadem.jpg",
+            "descriptionPageUrl": "/dota2/Diadem"
+        },
+        {
+            "name": "Gauntlets of Strength",
+            "cost": 140,
+            "category": "Attributes",
+            "imgUrl": "img/items/gauntlets_of_strength.jpg",
+            "descriptionPageUrl": "/dota2/Gauntlets_of_Strength"
+        },
+        {
+            "name": "Iron Branch",
+            "cost": 55,
+            "category": "Attributes",
+            "imgUrl": "img/items/iron_branch.jpg",
+            "descriptionPageUrl": "/dota2/Iron_Branch"
+        },
+        {
+            "name": "Mantle of Intelligence",
+            "cost": 140,
+            "category": "Attributes",
+            "imgUrl": "img/items/mantle_of_intelligence.jpg",
+            "descriptionPageUrl": "/dota2/Mantle_of_Intelligence"
+        },
+        {
+            "name": "Ogre Axe",
+            "cost": 1000,
+            "category": "Attributes",
+            "imgUrl": "img/items/ogre_axe.jpg",
+            "descriptionPageUrl": "/dota2/Ogre_Axe"
+        },
+        {
+            "name": "Robe of the Magi",
+            "cost": 450,
+            "category": "Attributes",
+            "imgUrl": "img/items/robe_of_the_magi.jpg",
+            "descriptionPageUrl": "/dota2/Robe_of_the_Magi"
+        },
+        {
+            "name": "Slippers of Agility",
+            "cost": 140,
+            "category": "Attributes",
+            "imgUrl": "img/items/slippers_of_agility.jpg",
+            "descriptionPageUrl": "/dota2/Slippers_of_Agility"
+        },
+        {
+            "name": "Staff of Wizardry",
+            "cost": 1000,
+            "category": "Attributes",
+            "imgUrl": "img/items/staff_of_wizardry.jpg",
+            "descriptionPageUrl": "/dota2/Staff_of_Wizardry"
+        },
+        {
+            "name": "Blades of Attack",
+            "cost": 450,
+            "category": "Equipment",
+            "imgUrl": "img/items/blades_of_attack.jpg",
+            "descriptionPageUrl": "/dota2/Blades_of_Attack"
+        },
+        {
+            "name": "Blitz Knuckles",
+            "cost": 1000,
+            "category": "Equipment",
+            "imgUrl": "img/items/blitz_knuckles.jpg",
+            "descriptionPageUrl": "/dota2/Blitz_Knuckles"
+        },
+        {
+            "name": "Broadsword",
+            "cost": 1000,
+            "category": "Equipment",
+            "imgUrl": "img/items/broadsword.jpg",
+            "descriptionPageUrl": "/dota2/Broadsword"
+        },
+        {
+            "name": "Chainmail",
+            "cost": 550,
+            "category": "Equipment",
+            "imgUrl": "img/items/chainmail.jpg",
+            "descriptionPageUrl": "/dota2/Chainmail"
+        },
+        {
+            "name": "Claymore",
+            "cost": 1350,
+            "category": "Equipment",
+            "imgUrl": "img/items/claymore.jpg",
+            "descriptionPageUrl": "/dota2/Claymore"
+        },
+        {
+            "name": "Gloves of Haste",
+            "cost": 450,
+            "category": "Equipment",
+            "imgUrl": "img/items/gloves_of_haste.jpg",
+            "descriptionPageUrl": "/dota2/Gloves_of_Haste"
+        },
+        {
+            "name": "Helm of Iron Will",
+            "cost": 975,
+            "category": "Equipment",
+            "imgUrl": "img/items/helm_of_iron_will.jpg",
+            "descriptionPageUrl": "/dota2/Helm_of_Iron_Will"
+        },
+        {
+            "name": "Infused Raindrops",
+            "cost": 225,
+            "category": "Equipment",
+            "imgUrl": "img/items/infused_raindrops.jpg",
+            "descriptionPageUrl": "/dota2/Infused_Raindrops"
+        },
+        {
+            "name": "Javelin",
+            "cost": 900,
+            "category": "Equipment",
+            "imgUrl": "img/items/javelin.jpg",
+            "descriptionPageUrl": "/dota2/Javelin"
+        },
+        {
+            "name": "Mithril Hammer",
+            "cost": 1600,
+            "category": "Equipment",
+            "imgUrl": "img/items/mithril_hammer.jpg",
+            "descriptionPageUrl": "/dota2/Mithril_Hammer"
+        },
+        {
+            "name": "Orb of Blight",
+            "cost": 300,
+            "category": "Equipment",
+            "imgUrl": "img/items/orb_of_blight.jpg",
+            "descriptionPageUrl": "/dota2/Orb_of_Blight"
+        },
+        {
+            "name": "Orb of Frost",
+            "cost": 300,
+            "category": "Equipment",
+            "imgUrl": "img/items/orb_of_frost.jpg",
+            "descriptionPageUrl": "/dota2/Orb_of_Frost"
+        },
+        {
+            "name": "Orb of Venom",
+            "cost": 350,
+            "category": "Equipment",
+            "imgUrl": "img/items/orb_of_venom.jpg",
+            "descriptionPageUrl": "/dota2/Orb_of_Venom"
+        },
+        {
+            "name": "Quelling Blade",
+            "cost": 100,
+            "category": "Equipment",
+            "imgUrl": "img/items/quelling_blade.jpg",
+            "descriptionPageUrl": "/dota2/Quelling_Blade"
+        },
+        {
+            "name": "Ring of Protection",
+            "cost": 175,
+            "category": "Equipment",
+            "imgUrl": "img/items/ring_of_protection.jpg",
+            "descriptionPageUrl": "/dota2/Ring_of_Protection"
+        },
+        {
+            "name": "Blink Dagger",
+            "cost": 2250,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/blink_dagger.jpg",
+            "descriptionPageUrl": "/dota2/Blink_Dagger"
+        },
+        {
+            "name": "Boots of Speed",
+            "cost": 500,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/boots_of_speed.jpg",
+            "descriptionPageUrl": "/dota2/Boots_of_Speed"
+        },
+        {
+            "name": "Cloak",
+            "cost": 800,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/cloak.jpg",
+            "descriptionPageUrl": "/dota2/Cloak"
+        },
+        {
+            "name": "Fluffy Hat",
+            "cost": 250,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/fluffy_hat.jpg",
+            "descriptionPageUrl": "/dota2/Fluffy_Hat"
+        },
+        {
+            "name": "Gem of True Sight",
+            "cost": 900,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/gem_of_true_sight.jpg",
+            "descriptionPageUrl": "/dota2/Gem_of_True_Sight"
+        },
+        {
+            "name": "Ghost Scepter",
+            "cost": 1500,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/ghost_scepter.jpg",
+            "descriptionPageUrl": "/dota2/Ghost_Scepter"
+        },
+        {
+            "name": "Magic Stick",
+            "cost": 200,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/magic_stick.jpg",
+            "descriptionPageUrl": "/dota2/Magic_Stick"
+        },
+        {
+            "name": "Morbid Mask",
+            "cost": 900,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/morbid_mask.jpg",
+            "descriptionPageUrl": "/dota2/Morbid_Mask"
+        },
+        {
+            "name": "Ring of Health",
+            "cost": 700,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/ring_of_health.jpg",
+            "descriptionPageUrl": "/dota2/Ring_of_Health"
+        },
+        {
+            "name": "Ring of Regen",
+            "cost": 175,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/ring_of_regen.jpg",
+            "descriptionPageUrl": "/dota2/Ring_of_Regen"
+        },
+        {
+            "name": "Sage's Mask",
+            "cost": 175,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/sages_mask.jpg",
+            "descriptionPageUrl": "/dota2/Sage%27s_Mask"
+        },
+        {
+            "name": "Shadow Amulet",
+            "cost": 900,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/shadow_amulet.jpg",
+            "descriptionPageUrl": "/dota2/Shadow_Amulet"
+        },
+        {
+            "name": "Void Stone",
+            "cost": 700,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/void_stone.jpg",
+            "descriptionPageUrl": "/dota2/Void_Stone"
+        },
+        {
+            "name": "Voodoo Mask",
+            "cost": 650,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/voodoo_mask.jpg",
+            "descriptionPageUrl": "/dota2/Voodoo_Mask"
+        },
+        {
+            "name": "Wind Lace",
+            "cost": 225,
+            "category": "Miscellaneous",
+            "imgUrl": "img/items/wind_lace.jpg",
+            "descriptionPageUrl": "/dota2/Wind_Lace"
+        },
+        {
+            "name": "Cornucopia",
+            "cost": 1200,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/cornucopia.jpg",
+            "descriptionPageUrl": "/dota2/Cornucopia"
+        },
+        {
+            "name": "Demon Edge",
+            "cost": 2200,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/demon_edge.jpg",
+            "descriptionPageUrl": "/dota2/Demon_Edge"
+        },
+        {
+            "name": "Eaglesong",
+            "cost": 2800,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/eaglesong.jpg",
+            "descriptionPageUrl": "/dota2/Eaglesong"
+        },
+        {
+            "name": "Energy Booster",
+            "cost": 800,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/energy_booster.jpg",
+            "descriptionPageUrl": "/dota2/Energy_Booster"
+        },
+        {
+            "name": "Hyperstone",
+            "cost": 2000,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/hyperstone.jpg",
+            "descriptionPageUrl": "/dota2/Hyperstone"
+        },
+        {
+            "name": "Mystic Staff",
+            "cost": 2800,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/mystic_staff.jpg",
+            "descriptionPageUrl": "/dota2/Mystic_Staff"
+        },
+        {
+            "name": "Platemail",
+            "cost": 1400,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/platemail.jpg",
+            "descriptionPageUrl": "/dota2/Platemail"
+        },
+        {
+            "name": "Point Booster",
+            "cost": 1200,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/point_booster.jpg",
+            "descriptionPageUrl": "/dota2/Point_Booster"
+        },
+        {
+            "name": "Reaver",
+            "cost": 2800,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/reaver.jpg",
+            "descriptionPageUrl": "/dota2/Reaver"
+        },
+        {
+            "name": "Ring of Tarrasque",
+            "cost": 1700,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/ring_of_tarrasque.jpg",
+            "descriptionPageUrl": "/dota2/Ring_of_Tarrasque"
+        },
+        {
+            "name": "Sacred Relic",
+            "cost": 3400,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/sacred_relic.jpg",
+            "descriptionPageUrl": "/dota2/Sacred_Relic"
+        },
+        {
+            "name": "Talisman of Evasion",
+            "cost": 1300,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/talisman_of_evasion.jpg",
+            "descriptionPageUrl": "/dota2/Talisman_of_Evasion"
+        },
+        {
+            "name": "Tiara of Selemene",
+            "cost": 1700,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/tiara_of_selemene.jpg",
+            "descriptionPageUrl": "/dota2/Tiara_of_Selemene"
+        },
+        {
+            "name": "Ultimate Orb",
+            "cost": 2800,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/ultimate_orb.jpg",
+            "descriptionPageUrl": "/dota2/Ultimate_Orb"
+        },
+        {
+            "name": "Vitality Booster",
+            "cost": 1000,
+            "category": "Secret Shop",
+            "imgUrl": "img/items/vitality_booster.jpg",
+            "descriptionPageUrl": "/dota2/Vitality_Booster"
+        },
+        {
+            "name": "Boots of Travel",
+            "cost": 2500,
+            "category": "Accessories",
+            "imgUrl": "img/items/boots_of_travel.jpg",
+            "descriptionPageUrl": "/dota2/Boots_of_Travel"
+        },
+        {
+            "name": "Bracer",
+            "cost": 505,
+            "category": "Accessories",
+            "imgUrl": "img/items/bracer.jpg",
+            "descriptionPageUrl": "/dota2/Bracer"
+        },
+        {
+            "name": "Falcon Blade",
+            "cost": 1125,
+            "category": "Accessories",
+            "imgUrl": "img/items/falcon_blade.jpg",
+            "descriptionPageUrl": "/dota2/Falcon_Blade"
+        },
+        {
+            "name": "Hand of Midas",
+            "cost": 2200,
+            "category": "Accessories",
+            "imgUrl": "img/items/hand_of_midas.jpg",
+            "descriptionPageUrl": "/dota2/Hand_of_Midas"
+        },
+        {
+            "name": "Magic Wand",
+            "cost": 460,
+            "category": "Accessories",
+            "imgUrl": "img/items/magic_wand.jpg",
+            "descriptionPageUrl": "/dota2/Magic_Wand"
+        },
+        {
+            "name": "Mask of Madness",
+            "cost": 1900,
+            "category": "Accessories",
+            "imgUrl": "img/items/mask_of_madness.jpg",
+            "descriptionPageUrl": "/dota2/Mask_of_Madness"
+        },
+        {
+            "name": "Moon Shard",
+            "cost": 4000,
+            "category": "Accessories",
+            "imgUrl": "img/items/moon_shard.jpg",
+            "descriptionPageUrl": "/dota2/Moon_Shard"
+        },
+        {
+            "name": "Null Talisman",
+            "cost": 505,
+            "category": "Accessories",
+            "imgUrl": "img/items/null_talisman.jpg",
+            "descriptionPageUrl": "/dota2/Null_Talisman"
+        },
+        {
+            "name": "Oblivion Staff",
+            "cost": 1625,
+            "category": "Accessories",
+            "imgUrl": "img/items/oblivion_staff.jpg",
+            "descriptionPageUrl": "/dota2/Oblivion_Staff"
+        },
+        {
+            "name": "Orb of Corrosion",
+            "cost": 1050,
+            "category": "Accessories",
+            "imgUrl": "img/items/orb_of_corrosion.jpg",
+            "descriptionPageUrl": "/dota2/Orb_of_Corrosion"
+        },
+        {
+            "name": "Perseverance",
+            "cost": 1400,
+            "category": "Accessories",
+            "imgUrl": "img/items/perseverance.jpg",
+            "descriptionPageUrl": "/dota2/Perseverance"
+        },
+        {
+            "name": "Phase Boots",
+            "cost": 1500,
+            "category": "Accessories",
+            "imgUrl": "img/items/phase_boots.jpg",
+            "descriptionPageUrl": "/dota2/Phase_Boots"
+        },
+        {
+            "name": "Power Treads",
+            "cost": 1400,
+            "category": "Accessories",
+            "imgUrl": "img/items/power_treads.jpg",
+            "descriptionPageUrl": "/dota2/Power_Treads"
+        },
+        {
+            "name": "Soul Booster",
+            "cost": 3000,
+            "category": "Accessories",
+            "imgUrl": "img/items/soul_booster.jpg",
+            "descriptionPageUrl": "/dota2/Soul_Booster"
+        },
+        {
+            "name": "Soul Ring",
+            "cost": 805,
+            "category": "Accessories",
+            "imgUrl": "img/items/soul_ring.jpg",
+            "descriptionPageUrl": "/dota2/Soul_Ring"
+        },
+        {
+            "name": "Wraith Band",
+            "cost": 505,
+            "category": "Accessories",
+            "imgUrl": "img/items/wraith_band.jpg",
+            "descriptionPageUrl": "/dota2/Wraith_Band"
+        },
+        {
+            "name": "Arcane Boots",
+            "cost": 1400,
+            "category": "Support",
+            "imgUrl": "img/items/arcane_boots.jpg",
+            "descriptionPageUrl": "/dota2/Arcane_Boots"
+        },
+        {
+            "name": "Boots of Bearing",
+            "cost": 4225,
+            "category": "Support",
+            "imgUrl": "img/items/boots_of_bearing.jpg",
+            "descriptionPageUrl": "/dota2/Boots_of_Bearing"
+        },
+        {
+            "name": "Buckler",
+            "cost": 425,
+            "category": "Support",
+            "imgUrl": "img/items/buckler.jpg",
+            "descriptionPageUrl": "/dota2/Buckler"
+        },
+        {
+            "name": "Drum of Endurance",
+            "cost": 1625,
+            "category": "Support",
+            "imgUrl": "img/items/drum_of_endurance.jpg",
+            "descriptionPageUrl": "/dota2/Drum_of_Endurance"
+        },
+        {
+            "name": "Guardian Greaves",
+            "cost": 4300,
+            "category": "Support",
+            "imgUrl": "img/items/guardian_greaves.jpg",
+            "descriptionPageUrl": "/dota2/Guardian_Greaves"
+        },
+        {
+            "name": "Headdress",
+            "cost": 425,
+            "category": "Support",
+            "imgUrl": "img/items/headdress.jpg",
+            "descriptionPageUrl": "/dota2/Headdress"
+        },
+        {
+            "name": "Holy Locket",
+            "cost": 2250,
+            "category": "Support",
+            "imgUrl": "img/items/holy_locket.jpg",
+            "descriptionPageUrl": "/dota2/Holy_Locket"
+        },
+        {
+            "name": "Mekansm",
+            "cost": 1775,
+            "category": "Support",
+            "imgUrl": "img/items/mekansm.jpg",
+            "descriptionPageUrl": "/dota2/Mekansm"
+        },
+        {
+            "name": "Pavise",
+            "cost": 1400,
+            "category": "Support",
+            "imgUrl": "img/items/pavise.jpg",
+            "descriptionPageUrl": "/dota2/Pavise"
+        },
+        {
+            "name": "Pipe of Insight",
+            "cost": 3725,
+            "category": "Support",
+            "imgUrl": "img/items/pipe_of_insight.jpg",
+            "descriptionPageUrl": "/dota2/Pipe_of_Insight"
+        },
+        {
+            "name": "Ring of Basilius",
+            "cost": 425,
+            "category": "Support",
+            "imgUrl": "img/items/ring_of_basilius.jpg",
+            "descriptionPageUrl": "/dota2/Ring_of_Basilius"
+        },
+        {
+            "name": "Solar Crest",
+            "cost": 2575,
+            "category": "Support",
+            "imgUrl": "img/items/solar_crest.jpg",
+            "descriptionPageUrl": "/dota2/Solar_Crest"
+        },
+        {
+            "name": "Spirit Vessel",
+            "cost": 2725,
+            "category": "Support",
+            "imgUrl": "img/items/spirit_vessel.jpg",
+            "descriptionPageUrl": "/dota2/Spirit_Vessel"
+        },
+        {
+            "name": "Tranquil Boots",
+            "cost": 900,
+            "category": "Support",
+            "imgUrl": "img/items/tranquil_boots.jpg",
+            "descriptionPageUrl": "/dota2/Tranquil_Boots"
+        },
+        {
+            "name": "Urn of Shadows",
+            "cost": 825,
+            "category": "Support",
+            "imgUrl": "img/items/urn_of_shadows.jpg",
+            "descriptionPageUrl": "/dota2/Urn_of_Shadows"
+        },
+        {
+            "name": "Vladmir's Offering",
+            "cost": 2200,
+            "category": "Support",
+            "imgUrl": "img/items/vladmirs_offering.jpg",
+            "descriptionPageUrl": "/dota2/Vladmir%27s_Offering"
+        },
+        {
+            "name": "Aether Lens",
+            "cost": 2275,
+            "category": "Magical",
+            "imgUrl": "img/items/aether_lens.jpg",
+            "descriptionPageUrl": "/dota2/Aether_Lens"
+        },
+        {
+            "name": "Aghanim's Scepter",
+            "cost": 4200,
+            "category": "Magical",
+            "imgUrl": "img/items/aghanims_scepter.jpg",
+            "descriptionPageUrl": "/dota2/Aghanim%27s_Scepter"
+        },
+        {
+            "name": "Bloodstone",
+            "cost": 4350,
+            "category": "Magical",
+            "imgUrl": "img/items/bloodstone.jpg",
+            "descriptionPageUrl": "/dota2/Bloodstone"
+        },
+        {
+            "name": "Dagon",
+            "cost": 2850,
+            "category": "Magical",
+            "imgUrl": "img/items/dagon.jpg",
+            "descriptionPageUrl": "/dota2/Dagon"
+        },
+        {
+            "name": "Ethereal Blade",
+            "cost": 5200,
+            "category": "Magical",
+            "imgUrl": "img/items/ethereal_blade.jpg",
+            "descriptionPageUrl": "/dota2/Ethereal_Blade"
+        },
+        {
+            "name": "Eul's Scepter of Divinity",
+            "cost": 2600,
+            "category": "Magical",
+            "imgUrl": "img/items/euls_scepter_of_divinity.jpg",
+            "descriptionPageUrl": "/dota2/Eul%27s_Scepter_of_Divinity"
+        },
+        {
+            "name": "Force Staff",
+            "cost": 2200,
+            "category": "Magical",
+            "imgUrl": "img/items/force_staff.jpg",
+            "descriptionPageUrl": "/dota2/Force_Staff"
+        },
+        {
+            "name": "Gleipnir",
+            "cost": 4550,
+            "category": "Magical",
+            "imgUrl": "img/items/gleipnir.jpg",
+            "descriptionPageUrl": "/dota2/Gleipnir"
+        },
+        {
+            "name": "Glimmer Cape",
+            "cost": 2150,
+            "category": "Magical",
+            "imgUrl": "img/items/glimmer_cape.jpg",
+            "descriptionPageUrl": "/dota2/Glimmer_Cape"
+        },
+        {
+            "name": "Meteor Hammer",
+            "cost": 2850,
+            "category": "Magical",
+            "imgUrl": "img/items/meteor_hammer.jpg",
+            "descriptionPageUrl": "/dota2/Meteor_Hammer"
+        },
+        {
+            "name": "Octarine Core",
+            "cost": 4900,
+            "category": "Magical",
+            "imgUrl": "img/items/octarine_core.jpg",
+            "descriptionPageUrl": "/dota2/Octarine_Core"
+        },
+        {
+            "name": "Orchid Malevolence",
+            "cost": 3275,
+            "category": "Magical",
+            "imgUrl": "img/items/orchid_malevolence.jpg",
+            "descriptionPageUrl": "/dota2/Orchid_Malevolence"
+        },
+        {
+            "name": "Refresher Orb",
+            "cost": 5000,
+            "category": "Magical",
+            "imgUrl": "img/items/refresher_orb.jpg",
+            "descriptionPageUrl": "/dota2/Refresher_Orb"
+        },
+        {
+            "name": "Rod of Atos",
+            "cost": 2250,
+            "category": "Magical",
+            "imgUrl": "img/items/rod_of_atos.jpg",
+            "descriptionPageUrl": "/dota2/Rod_of_Atos"
+        },
+        {
+            "name": "Scythe of Vyse",
+            "cost": 5200,
+            "category": "Magical",
+            "imgUrl": "img/items/scythe_of_vyse.jpg",
+            "descriptionPageUrl": "/dota2/Scythe_of_Vyse"
+        },
+        {
+            "name": "Wind Waker",
+            "cost": 6800,
+            "category": "Magical",
+            "imgUrl": "img/items/wind_waker.jpg",
+            "descriptionPageUrl": "/dota2/Wind_Waker"
+        },
+        {
+            "name": "Aeon Disk",
+            "cost": 3000,
+            "category": "Armor",
+            "imgUrl": "img/items/aeon_disk.jpg",
+            "descriptionPageUrl": "/dota2/Aeon_Disk"
+        },
+        {
+            "name": "Armlet of Mordiggian",
+            "cost": 2500,
+            "category": "Armor",
+            "imgUrl": "img/items/armlet_of_mordiggian.jpg",
+            "descriptionPageUrl": "/dota2/Armlet_of_Mordiggian"
+        },
+        {
+            "name": "Assault Cuirass",
+            "cost": 5125,
+            "category": "Armor",
+            "imgUrl": "img/items/assault_cuirass.jpg",
+            "descriptionPageUrl": "/dota2/Assault_Cuirass"
+        },
+        {
+            "name": "Black King Bar",
+            "cost": 4050,
+            "category": "Armor",
+            "imgUrl": "img/items/black_king_bar.jpg",
+            "descriptionPageUrl": "/dota2/Black_King_Bar"
+        },
+        {
+            "name": "Blade Mail",
+            "cost": 2300,
+            "category": "Armor",
+            "imgUrl": "img/items/blade_mail.jpg",
+            "descriptionPageUrl": "/dota2/Blade_Mail"
+        },
+        {
+            "name": "Crimson Guard",
+            "cost": 3725,
+            "category": "Armor",
+            "imgUrl": "img/items/crimson_guard.jpg",
+            "descriptionPageUrl": "/dota2/Crimson_Guard"
+        },
+        {
+            "name": "Eternal Shroud",
+            "cost": 3700,
+            "category": "Armor",
+            "imgUrl": "img/items/eternal_shroud.jpg",
+            "descriptionPageUrl": "/dota2/Eternal_Shroud"
+        },
+        {
+            "name": "Eye of Skadi",
+            "cost": 5900,
+            "category": "Armor",
+            "imgUrl": "img/items/eye_of_skadi.jpg",
+            "descriptionPageUrl": "/dota2/Eye_of_Skadi"
+        },
+        {
+            "name": "Heart of Tarrasque",
+            "cost": 5100,
+            "category": "Armor",
+            "imgUrl": "img/items/heart_of_tarrasque.jpg",
+            "descriptionPageUrl": "/dota2/Heart_of_Tarrasque"
+        },
+        {
+            "name": "Helm of the Dominator",
+            "cost": 2550,
+            "category": "Armor",
+            "imgUrl": "img/items/helm_of_the_dominator.jpg",
+            "descriptionPageUrl": "/dota2/Helm_of_the_Dominator"
+        },
+        {
+            "name": "Helm of the Overlord",
+            "cost": 5650,
+            "category": "Armor",
+            "imgUrl": "img/items/helm_of_the_overlord.jpg",
+            "descriptionPageUrl": "/dota2/Helm_of_the_Overlord"
+        },
+        {
+            "name": "Linken's Sphere",
+            "cost": 4800,
+            "category": "Armor",
+            "imgUrl": "img/items/linkens_sphere.jpg",
+            "descriptionPageUrl": "/dota2/Linken%27s_Sphere"
+        },
+        {
+            "name": "Lotus Orb",
+            "cost": 3850,
+            "category": "Armor",
+            "imgUrl": "img/items/lotus_orb.jpg",
+            "descriptionPageUrl": "/dota2/Lotus_Orb"
+        },
+        {
+            "name": "Shiva's Guard",
+            "cost": 5175,
+            "category": "Armor",
+            "imgUrl": "img/items/shivas_guard.jpg",
+            "descriptionPageUrl": "/dota2/Shiva%27s_Guard"
+        },
+        {
+            "name": "Vanguard",
+            "cost": 1700,
+            "category": "Armor",
+            "imgUrl": "img/items/vanguard.jpg",
+            "descriptionPageUrl": "/dota2/Vanguard"
+        },
+        {
+            "name": "Veil of Discord",
+            "cost": 1725,
+            "category": "Armor",
+            "imgUrl": "img/items/veil_of_discord.jpg",
+            "descriptionPageUrl": "/dota2/Veil_of_Discord"
+        },
+        {
+            "name": "Abyssal Blade",
+            "cost": 6250,
+            "category": "Weapons",
+            "imgUrl": "img/items/abyssal_blade.jpg",
+            "descriptionPageUrl": "/dota2/Abyssal_Blade"
+        },
+        {
+            "name": "Battle Fury",
+            "cost": 3900,
+            "category": "Weapons",
+            "imgUrl": "img/items/battle_fury.jpg",
+            "descriptionPageUrl": "/dota2/Battle_Fury"
+        },
+        {
+            "name": "Bloodthorn",
+            "cost": 6625,
+            "category": "Weapons",
+            "imgUrl": "img/items/bloodthorn.jpg",
+            "descriptionPageUrl": "/dota2/Bloodthorn"
+        },
+        {
+            "name": "Butterfly",
+            "cost": 5450,
+            "category": "Weapons",
+            "imgUrl": "img/items/butterfly.jpg",
+            "descriptionPageUrl": "/dota2/Butterfly"
+        },
+        {
+            "name": "Crystalys",
+            "cost": 2000,
+            "category": "Weapons",
+            "imgUrl": "img/items/crystalys.jpg",
+            "descriptionPageUrl": "/dota2/Crystalys"
+        },
+        {
+            "name": "Daedalus",
+            "cost": 5100,
+            "category": "Weapons",
+            "imgUrl": "img/items/daedalus.jpg",
+            "descriptionPageUrl": "/dota2/Daedalus"
+        },
+        {
+            "name": "Desolator",
+            "cost": 3500,
+            "category": "Weapons",
+            "imgUrl": "img/items/desolator.jpg",
+            "descriptionPageUrl": "/dota2/Desolator"
+        },
+        {
+            "name": "Diffusal Blade",
+            "cost": 2500,
+            "category": "Weapons",
+            "imgUrl": "img/items/diffusal_blade.jpg",
+            "descriptionPageUrl": "/dota2/Diffusal_Blade"
+        },
+        {
+            "name": "Disperser",
+            "cost": 6100,
+            "category": "Weapons",
+            "imgUrl": "img/items/disperser.jpg",
+            "descriptionPageUrl": "/dota2/Disperser"
+        },
+        {
+            "name": "Divine Rapier",
+            "cost": 5600,
+            "category": "Weapons",
+            "imgUrl": "img/items/divine_rapier.jpg",
+            "descriptionPageUrl": "/dota2/Divine_Rapier"
+        },
+        {
+            "name": "Mage Slayer",
+            "cost": 2800,
+            "category": "Weapons",
+            "imgUrl": "img/items/mage_slayer.jpg",
+            "descriptionPageUrl": "/dota2/Mage_Slayer"
+        },
+        {
+            "name": "Monkey King Bar",
+            "cost": 4700,
+            "category": "Weapons",
+            "imgUrl": "img/items/monkey_king_bar.jpg",
+            "descriptionPageUrl": "/dota2/Monkey_King_Bar"
+        },
+        {
+            "name": "Nullifier",
+            "cost": 4375,
+            "category": "Weapons",
+            "imgUrl": "img/items/nullifier.jpg",
+            "descriptionPageUrl": "/dota2/Nullifier"
+        },
+        {
+            "name": "Parasma",
+            "cost": 5975,
+            "category": "Weapons",
+            "imgUrl": "img/items/parasma.jpg",
+            "descriptionPageUrl": "/dota2/Parasma"
+        },
+        {
+            "name": "Radiance",
+            "cost": 4700,
+            "category": "Weapons",
+            "imgUrl": "img/items/radiance.jpg",
+            "descriptionPageUrl": "/dota2/Radiance"
+        },
+        {
+            "name": "Revenant's Brooch",
+            "cost": 3300,
+            "category": "Weapons",
+            "imgUrl": "img/items/revenants_brooch.jpg",
+            "descriptionPageUrl": "/dota2/Revenant%27s_Brooch"
+        },
+        {
+            "name": "Shadow Blade",
+            "cost": 3250,
+            "category": "Weapons",
+            "imgUrl": "img/items/shadow_blade.jpg",
+            "descriptionPageUrl": "/dota2/Shadow_Blade"
+        },
+        {
+            "name": "Silver Edge",
+            "cost": 5700,
+            "category": "Weapons",
+            "imgUrl": "img/items/silver_edge.jpg",
+            "descriptionPageUrl": "/dota2/Silver_Edge"
+        },
+        {
+            "name": "Skull Basher",
+            "cost": 2875,
+            "category": "Weapons",
+            "imgUrl": "img/items/skull_basher.jpg",
+            "descriptionPageUrl": "/dota2/Skull_Basher"
+        },
+        {
+            "name": "Witch Blade",
+            "cost": 2775,
+            "category": "Weapons",
+            "imgUrl": "img/items/witch_blade.jpg",
+            "descriptionPageUrl": "/dota2/Witch_Blade"
+        },
+        {
+            "name": "Arcane Blink",
+            "cost": 6800,
+            "category": "Armaments",
+            "imgUrl": "img/items/arcane_blink.jpg",
+            "descriptionPageUrl": "/dota2/Arcane_Blink"
+        },
+        {
+            "name": "Dragon Lance",
+            "cost": 1900,
+            "category": "Armaments",
+            "imgUrl": "img/items/dragon_lance.jpg",
+            "descriptionPageUrl": "/dota2/Dragon_Lance"
+        },
+        {
+            "name": "Echo Sabre",
+            "cost": 2700,
+            "category": "Armaments",
+            "imgUrl": "img/items/echo_sabre.jpg",
+            "descriptionPageUrl": "/dota2/Echo_Sabre"
+        },
+        {
+            "name": "Harpoon",
+            "cost": 4700,
+            "category": "Armaments",
+            "imgUrl": "img/items/harpoon.jpg",
+            "descriptionPageUrl": "/dota2/Harpoon"
+        },
+        {
+            "name": "Heaven's Halberd",
+            "cost": 2600,
+            "category": "Armaments",
+            "imgUrl": "img/items/heavens_halberd.jpg",
+            "descriptionPageUrl": "/dota2/Heaven%27s_Halberd"
+        },
+        {
+            "name": "Hurricane Pike",
+            "cost": 4450,
+            "category": "Armaments",
+            "imgUrl": "img/items/hurricane_pike.jpg",
+            "descriptionPageUrl": "/dota2/Hurricane_Pike"
+        },
+        {
+            "name": "Kaya",
+            "cost": 2100,
+            "category": "Armaments",
+            "imgUrl": "img/items/kaya.jpg",
+            "descriptionPageUrl": "/dota2/Kaya"
+        },
+        {
+            "name": "Kaya and Sange",
+            "cost": 4200,
+            "category": "Armaments",
+            "imgUrl": "img/items/kaya_and_sange.jpg",
+            "descriptionPageUrl": "/dota2/Kaya_and_Sange"
+        },
+        {
+            "name": "Khanda",
+            "cost": 5600,
+            "category": "Armaments",
+            "imgUrl": "img/items/khanda.jpg",
+            "descriptionPageUrl": "/dota2/Khanda"
+        },
+        {
+            "name": "Maelstrom",
+            "cost": 2950,
+            "category": "Armaments",
+            "imgUrl": "img/items/maelstrom.jpg",
+            "descriptionPageUrl": "/dota2/Maelstrom"
+        },
+        {
+            "name": "Manta Style",
+            "cost": 4650,
+            "category": "Armaments",
+            "imgUrl": "img/items/manta_style.jpg",
+            "descriptionPageUrl": "/dota2/Manta_Style"
+        },
+        {
+            "name": "Mjollnir",
+            "cost": 5500,
+            "category": "Armaments",
+            "imgUrl": "img/items/mjollnir.jpg",
+            "descriptionPageUrl": "/dota2/Mjollnir"
+        },
+        {
+            "name": "Overwhelming Blink",
+            "cost": 6800,
+            "category": "Armaments",
+            "imgUrl": "img/items/overwhelming_blink.jpg",
+            "descriptionPageUrl": "/dota2/Overwhelming_Blink"
+        },
+        {
+            "name": "Phylactery",
+            "cost": 2600,
+            "category": "Armaments",
+            "imgUrl": "img/items/phylactery.jpg",
+            "descriptionPageUrl": "/dota2/Phylactery"
+        },
+        {
+            "name": "Sange",
+            "cost": 2100,
+            "category": "Armaments",
+            "imgUrl": "img/items/sange.jpg",
+            "descriptionPageUrl": "/dota2/Sange"
+        },
+        {
+            "name": "Sange and Yasha",
+            "cost": 4200,
+            "category": "Armaments",
+            "imgUrl": "img/items/sange_and_yasha.jpg",
+            "descriptionPageUrl": "/dota2/Sange_and_Yasha"
+        },
+        {
+            "name": "Satanic",
+            "cost": 5050,
+            "category": "Armaments",
+            "imgUrl": "img/items/satanic.jpg",
+            "descriptionPageUrl": "/dota2/Satanic"
+        },
+        {
+            "name": "Swift Blink",
+            "cost": 6800,
+            "category": "Armaments",
+            "imgUrl": "img/items/swift_blink.jpg",
+            "descriptionPageUrl": "/dota2/Swift_Blink"
+        },
+        {
+            "name": "Yasha",
+            "cost": 2100,
+            "category": "Armaments",
+            "imgUrl": "img/items/yasha.jpg",
+            "descriptionPageUrl": "/dota2/Yasha"
+        },
+        {
+            "name": "Yasha and Kaya",
+            "cost": 4200,
+            "category": "Armaments",
+            "imgUrl": "img/items/yasha_and_kaya.jpg",
+            "descriptionPageUrl": "/dota2/Yasha_and_Kaya"
+        }
+    ]
+}
